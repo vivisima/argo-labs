@@ -23,7 +23,7 @@ spec:
         tier: front
     spec:
       containers:
-      - image: schoolofdevops/vote
+      - image: schoolofdevops/vote:v5
         name: vote
         imagePullPolicy: Always
         resources: 
